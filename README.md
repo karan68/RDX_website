@@ -1,6 +1,6 @@
 # 🚀 Echo Nest - Laptop Showcase Platform
 
-A modern, responsive laptop showcase website built with React, TypeScript, and Tailwind CSS. Echo Nest helps users discover the perfect laptop for their needs with an immersive video experience and detailed specifications. test
+A modern, responsive laptop showcase website built with React, TypeScript, and Tailwind CSS. Echo Nest helps users discover the perfect laptop for their needs with an immersive video experience and detailed specifications.
 
 ## ✨ Features
 
@@ -212,4 +212,5 @@ If you encounter any issues:
 **Built with ❤️ for laptop enthusiasts**
 
 🌐 **Live Demo**: [Your Netlify URL]
+
 
